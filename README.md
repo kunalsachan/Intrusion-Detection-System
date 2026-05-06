@@ -160,11 +160,6 @@ docker run -it --name demo_firewall --net=host --privileged ubuntu /bin/bash
 
 ---
 
-## 👨‍💻 Contributors
-
-Made with ❤️ by Anubhav Chaudhary
-
----
 
 Feel free to fork and modify for university, enterprise, or IoT security deployments.
 
